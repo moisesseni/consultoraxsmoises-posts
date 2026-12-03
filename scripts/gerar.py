@@ -14,7 +14,8 @@ spec.json pode ser um objeto ou uma lista de objetos:
   {"tipo": "reel", "arquivo": "reels/2026-12-04.mp4",
    "nome": "Seu Zé", "negocio": "padaria", "cidade": "São João del-Rei",
    "conta": 800, "camisa": "#e4572e"}
-   -> também grava a capa em <arquivo>.jpg
+   -> também grava a capa em <arquivo>.jpg; tem narração (voz pt-BR offline)
+   Dependências: pip install --break-system-packages "sherpa-onnx<2" num2words  (ffmpeg e Pillow)
 
 Cores e fontes seguem a capa do perfil (azul-marinho + amarelo).
 """
@@ -164,68 +165,120 @@ def conta_card(d, x, y, valor, cor=WHITE, risco=False):
         w = d.textlength(brl(valor), font=f)
         d.line([(x + 30, y + 215), (x + 50 + w, y + 205)], fill=RED, width=10)
 
+# ---------------- voz (TTS offline, voz pt-BR "faber" do projeto Piper) ----------------
+VOZ_URL = "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium.tar.bz2"
+VOZ_DIR = "/tmp/voz/vits-piper-pt_BR-faber-medium/"
+_tts = None
+def _voz():
+    """Requer: pip install --break-system-packages "sherpa-onnx<2" num2words"""
+    global _tts
+    if _tts: return _tts
+    import sherpa_onnx
+    if not os.path.exists(VOZ_DIR + "tokens.txt"):
+        os.makedirs("/tmp/voz", exist_ok=True)
+        subprocess.run(["curl", "-sL", "-o", "/tmp/voz/v.tar.bz2", VOZ_URL], check=True)
+        subprocess.run(["tar", "-xjf", "/tmp/voz/v.tar.bz2", "-C", "/tmp/voz"], check=True)
+    cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+        vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=VOZ_DIR + "pt_BR-faber-medium.onnx",
+             tokens=VOZ_DIR + "tokens.txt", data_dir=VOZ_DIR + "espeak-ng-data"), num_threads=2))
+    _tts = sherpa_onnx.OfflineTts(cfg)
+    return _tts
+
+def falar(texto):
+    import numpy as np
+    a = _voz().generate(texto, sid=0, speed=1.08)
+    return np.clip(np.array(a.samples, dtype="float32"), -1, 1), a.sample_rate
+
+def extenso(v):
+    from num2words import num2words
+    return num2words(int(v), lang="pt_BR").replace(",", "")
+
+def topo(d, W):
+    """Faixa fixa com nome e telefone, em todos os quadros."""
+    d.rounded_rectangle((60, 150, W - 60, 262), radius=56, fill=YEL)
+    f1 = font("ExtraBold", 44); f2 = font("Black", 50)
+    t1 = "Moisés Seni  •  "; t2 = "(32) 99809-8119"
+    w = d.textlength(t1, font=f1) + d.textlength(t2, font=f2)
+    x = W / 2 - w / 2
+    d.text((x, 177), t1, font=f1, fill=NAVY)
+    d.text((x + d.textlength(t1, font=f1), 172), t2, font=f2, fill=NAVY)
+
 def reel(spec):
+    import numpy as np, wave
     W, H, FPS = 1080, 1920, 30
     nome = spec.get("nome", "Seu Zé"); neg = spec.get("negocio", "padaria")
     cid = spec.get("cidade", "São João del-Rei"); conta = int(spec.get("conta", 800))
     cam = hexrgb(spec.get("camisa", "#e4572e"))
-    eco = round(conta * 0.33); nova = conta - eco
-    cenas = [  # (duração s, função)
-        (3.0, "apresenta"), (3.5, "conta"), (3.8, "perde"), (4.2, "desconto"), (3.5, "cta")]
-    total = sum(c[0] for c in cenas)
+    eco = round(conta * 0.33); nova = conta - eco; anual = eco * 12
+    falas = {
+        "apresenta": f"Esse é o {nome}, dono de {neg} em {cid}.",
+        "conta": f"Todo mês, ele paga {extenso(conta)} reais na conta da Cemig.",
+        "perde": f"Mas ele não sabe do desconto, e perde {extenso(eco)} reais por mês. São {extenso(anual)} reais por ano!",
+        "desconto": f"Com desconto a partir de trinta e três por cento, a conta cai pra {extenso(nova)} reais. Sem obra, sem instalação e sem fidelidade.",
+        "cta": "Sua conta da Cemig passa de quatrocentos reais? Comenta conta, que eu faço sua simulação grátis. Fala com o Moisés!",
+    }
+    ordem = ["apresenta", "conta", "perde", "desconto", "cta"]
+    audios, cenas, sr = [], [], 22050
+    for c in ordem:
+        a, sr = falar(falas[c])
+        pad = np.zeros(int(sr * 0.45), dtype="float32")
+        audios.append(np.concatenate([np.zeros(int(sr * 0.15), dtype="float32"), a, pad]))
+        cenas.append((len(audios[-1]) / sr, c))
+    voz = np.concatenate(audios)
     out = spec["arquivo"]; os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+    wav = out.rsplit(".", 1)[0] + ".wav"
+    w = wave.open(wav, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+    w.writeframes((voz * 32767).astype("<i2").tobytes()); w.close()
+    total = len(voz) / sr
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i",
-                          "anullsrc=channel_layout=stereo:sample_rate=44100", "-shortest",
+                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                          "-c:a", "aac", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
-    capa = None
-    n = int(total * FPS)
-    for i in range(n):
-        t = i / FPS; acc = 0
-        for dur, nomec in cenas:
-            if t < acc + dur: lt = t - acc; break
+                          "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", "-shortest",
+                          "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    capa = None; DY = 110
+    for i in range(int(total * FPS) + 1):
+        t = i / FPS; acc = 0; lt = 0; nomec = ordem[-1]
+        for dur, c in cenas:
+            if t < acc + dur: lt = t - acc; nomec = c; break
             acc += dur
         im, d = fundo(W, H)
-        k = min(1, lt / 0.4)  # entrada
+        k = min(1, lt / 0.4)
         if nomec == "apresenta":
-            texto_centro(d, W, 230, f"Esse é o {nome}", font("Black", 96), YEL)
-            texto_centro(d, W, 360, f"dono de {neg} em {cid}", font("SemiBold", 60))
-            boneco(d, W / 2, 1150 + (1 - k) * 300, 1.6, "normal", cam, lt)
+            texto_centro(d, W, 230 + DY, f"Esse é o {nome}", font("Black", 96), YEL)
+            texto_centro(d, W, 360 + DY, f"dono de {neg} em {cid}", font("SemiBold", 60))
+            boneco(d, W / 2, 1180 + DY + (1 - k) * 300, 1.5, "normal", cam, lt)
         elif nomec == "conta":
-            texto_centro(d, W, 200, "Todo mês ele paga", font("SemiBold", 66))
-            v = int(conta * min(1, lt / 1.6))
-            conta_card(d, W / 2 - 260, 340, v, NAVY)
-            boneco(d, W / 2, 1270, 1.35, "triste", cam, lt)
+            texto_centro(d, W, 200 + DY, "Todo mês ele paga", font("SemiBold", 66))
+            conta_card(d, W / 2 - 260, 330 + DY, int(conta * min(1, lt / 1.6)), NAVY)
+            boneco(d, W / 2, 1290 + DY, 1.3, "triste", cam, lt)
         elif nomec == "perde":
-            texto_centro(d, W, 190, "Mas ele não sabe do desconto...", font("ExtraBold", 66))
-            texto_centro(d, W, 380, f"e perde {brl(eco)} por mês", font("Black", 82), YEL)
-            boneco(d, W / 2, 1300, 1.35, "triste", cam, lt)
+            texto_centro(d, W, 190 + DY, "Mas ele não sabe do desconto...", font("ExtraBold", 64))
+            texto_centro(d, W, 330 + DY, f"e perde {brl(eco)} por mês", font("Black", 80), YEL)
+            texto_centro(d, W, 440 + DY, f"({brl(anual)} por ano!)", font("SemiBold", 52))
+            boneco(d, W / 2, 1320 + DY, 1.3, "triste", cam, lt)
             for j in range(6):
                 fase = (lt * 0.9 + j / 6) % 1
-                x = 160 + j * 140 + math.sin(lt * 3 + j) * 40
-                y = 1050 - fase * 520
-                nota(d, x, y, s=0.9)
+                nota(d, 160 + j * 140 + math.sin(lt * 3 + j) * 40, 1080 + DY - fase * 480, s=0.9)
         elif nomec == "desconto":
-            texto_centro(d, W, 170, "Com desconto a partir de 33%", font("ExtraBold", 64))
-            conta_card(d, W / 2 - 260, 300, conta, (150, 150, 160), risco=True)
-            f = font("Black", 92)
-            txt = brl(nova)
-            d.rounded_rectangle((W / 2 - 300, 640, W / 2 + 300, 790), radius=40, fill=YEL)
-            d.text((W / 2 - d.textlength(txt, font=f) / 2, 662), txt, font=f, fill=NAVY)
-            texto_centro(d, W, 820, "sem obra • sem instalação • sem fidelidade", font("SemiBold", 42), SOFT)
-            boneco(d, W / 2, 1350, 1.3, "feliz", cam, lt)
-        else:  # cta
-            texto_centro(d, W, 260, "Sua conta da Cemig passa de R$ 400?", font("Black", 88), WHITE, lh=104)
-            d.rounded_rectangle((90, 760, W - 90, 980), radius=50, fill=YEL)
-            texto_centro(d, W, 800, "Comenta CONTA", font("Black", 100), NAVY)
-            texto_centro(d, W, 1060, "que eu faço sua simulação grátis", font("SemiBold", 52))
-            boneco(d, W / 2, 1460, 1.0, "feliz", cam, lt)
-            texto_centro(d, W, 1820, "Moisés Seni | Consultor autorizado AXS  •  " + HANDLE, font("Medium", 30), SOFT)
+            texto_centro(d, W, 170 + DY, "Com desconto a partir de 33%", font("ExtraBold", 64))
+            conta_card(d, W / 2 - 260, 290 + DY, conta, (150, 150, 160), risco=True)
+            f = font("Black", 92); txt = brl(nova)
+            d.rounded_rectangle((W / 2 - 300, 630 + DY, W / 2 + 300, 780 + DY), radius=40, fill=YEL)
+            d.text((W / 2 - d.textlength(txt, font=f) / 2, 652 + DY), txt, font=f, fill=NAVY)
+            texto_centro(d, W, 810 + DY, "sem obra • sem instalação • sem fidelidade", font("SemiBold", 42), SOFT)
+            boneco(d, W / 2, 1370 + DY, 1.25, "feliz", cam, lt)
+        else:
+            texto_centro(d, W, 230 + DY, "Sua conta da Cemig passa de R$ 400?", font("Black", 88), WHITE, lh=104)
+            d.rounded_rectangle((90, 720 + DY, W - 90, 940 + DY), radius=50, fill=YEL)
+            texto_centro(d, W, 760 + DY, "Comenta CONTA", font("Black", 100), NAVY)
+            texto_centro(d, W, 1010 + DY, "que eu faço sua simulação grátis", font("SemiBold", 52))
+            boneco(d, W / 2, 1480 + DY, 0.95, "feliz", cam, lt)
+        topo(d, W)
         if nomec == "desconto" and capa is None and lt > 1.0:
             capa = im.copy()
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
+    os.remove(wav)
     (capa or im).save(out.rsplit(".", 1)[0] + ".jpg", quality=92)
     return out
 
