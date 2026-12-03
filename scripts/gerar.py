@@ -41,7 +41,8 @@ def hexrgb(h):
     h = h.lstrip("#"); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 def wrap(d, text, f, maxw):
-    words, lines, cur = text.split(), [], ""
+    words, lines, cur = text.replace("R$ ", "R$ ").split(" "), [], ""
+    words = [w for w in words if w]
     for w in words:
         t = (cur + " " + w).strip()
         if d.textlength(t, font=f) <= maxw: cur = t
