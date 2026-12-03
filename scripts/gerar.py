@@ -15,6 +15,7 @@ spec.json pode ser um objeto ou uma lista de objetos:
    "nome": "Seu Zé", "negocio": "padaria", "cidade": "São João del-Rei",
    "conta": 800, "camisa": "#e4572e"}
    -> também grava a capa em <arquivo>.jpg; tem narração (voz pt-BR offline)
+   Opcional: "audios": ["cena1.wav", ..., "cena5.wav"] usa a voz gravada do Moisés no lugar da voz sintética.
    Dependências: pip install --break-system-packages "sherpa-onnx<2" num2words  (ffmpeg e Pillow)
 
 Cores e fontes seguem a capa do perfil (azul-marinho + amarelo).
@@ -219,8 +220,15 @@ def reel(spec):
     }
     ordem = ["apresenta", "conta", "perde", "desconto", "cta"]
     audios, cenas, sr = [], [], 22050
-    for c in ordem:
-        a, sr = falar(falas[c])
+    externos = spec.get("audios")  # 5 arquivos .wav (voz do Moisés), um por cena, na ordem
+    for idx, c in enumerate(ordem):
+        if externos:
+            ww = wave.open(externos[idx]); sr = ww.getframerate()
+            a = np.frombuffer(ww.readframes(ww.getnframes()), dtype="<i2").astype("float32") / 32768
+            if ww.getnchannels() == 2: a = a.reshape(-1, 2).mean(axis=1)
+            ww.close()
+        else:
+            a, sr = falar(falas[c])
         pad = np.zeros(int(sr * 0.45), dtype="float32")
         audios.append(np.concatenate([np.zeros(int(sr * 0.15), dtype="float32"), a, pad]))
         cenas.append((len(audios[-1]) / sr, c))
