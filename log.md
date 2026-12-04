@@ -8,6 +8,8 @@
 | 2026-12-03 | Post | Apresentação no Facebook | FB 1562888083566287_122098113753571331 |
 | 2026-12-03 | Post (quinta, economia) | Conta R$ 1.200 → R$ 396/mês, R$ 4.752/ano (posts/2026-12-03-economia-1200.jpg) | IG 18095046032705051 · FB 1562888083566287_122098476321571331 |
 | 2026-12-03 | Story | "Sua conta passa de R$ 400? 33% / Me chama no Direct" (stories/2026-12-03.jpg) | IG 17974798299192790 |
+| 2026-12-04 | Reel (sexta) | Seu Antônio, pizzaria, Tiradentes, conta R$ 1.350 → R$ 446/mês, R$ 5.352/ano (camisa verde-azulada #2a9d8f) | IG 18103655534432858 · FB 1562888083566287_122099341659571331 |
+| 2026-12-04 | Story | "Quanto veio sua conta da Cemig esse mês? -33% / Me chama no Direct" (stories/2026-12-04.jpg) | IG 18121096106328544 |
 
 Prontos e ainda não publicados: posts/2026-12-03-placa.jpg (dúvida "Precisa instalar placa?" — usar na primeira terça, 08/12).
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
