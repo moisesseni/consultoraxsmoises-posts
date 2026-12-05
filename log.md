@@ -10,6 +10,8 @@
 | 2026-12-03 | Story | "Sua conta passa de R$ 400? 33% / Me chama no Direct" (stories/2026-12-03.jpg) | IG 17974798299192790 |
 | 2026-12-04 | Reel (sexta) | Seu Antônio, pizzaria, Tiradentes, conta R$ 1.350 → R$ 446/mês, R$ 5.352/ano (camisa verde-azulada #2a9d8f) | IG 18103655534432858 · FB 1562888083566287_122099341659571331 |
 | 2026-12-04 | Story | "Quanto veio sua conta da Cemig esse mês? -33% / Me chama no Direct" (stories/2026-12-04.jpg) | IG 18121096106328544 |
+| 2026-12-05 | Post (sábado, segmento/cidade) | Academia em Barbacena: "Sua conta de luz passa de R$ 400? -33%" (posts/2026-12-05-academia-barbacena.jpg) | IG 17889224370512361 · FB 1562888083566287_122100191799571331 |
+| 2026-12-05 | Story | "Conta de R$ 900 na Cemig? Economia a partir de R$ 297/mês (R$ 3.564/ano) / Me chama no Direct" (stories/2026-12-05.jpg) | IG 17922965625333469 |
 
 Prontos e ainda não publicados: posts/2026-12-03-placa.jpg (dúvida "Precisa instalar placa?" — usar na primeira terça, 08/12).
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
