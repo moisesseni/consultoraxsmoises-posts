@@ -14,8 +14,10 @@
 | 2026-12-05 | Story | "Conta de R$ 900 na Cemig? Economia a partir de R$ 297/mês (R$ 3.564/ano) / Me chama no Direct" (stories/2026-12-05.jpg) | IG 17922965625333469 |
 | 2026-12-07 | Reel (segunda) | Seu Geraldo, restaurante, Prados, conta R$ 1.800 → R$ 594/mês, R$ 7.128/ano (camisa roxa #8e44ad) | IG 18001711533028882 · FB 1562888083566287_122102103057571331 |
 | 2026-12-07 | Story | "Dá pra pagar menos na Cemig sem instalar nada? Dá sim! / Me chama no Direct" (stories/2026-12-07.jpg) | IG 18053555297819035 |
+| 2026-12-08 | Post (terça, dúvida) | "Precisa instalar placa?" — Não (posts/2026-12-03-placa.jpg) | IG 18136375045664826 · FB 1562888083566287_122103005307571331 |
+| 2026-12-08 | Story | "Desconto na Cemig sem mexer em nada: -33% / sem obra, sem investimento, sem fidelidade / Me chama no Direct" (stories/2026-12-08.jpg) | IG 18092930903274102 |
 
-Prontos e ainda não publicados: posts/2026-12-03-placa.jpg (dúvida "Precisa instalar placa?" — usar na primeira terça, 08/12).
+Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12). Próximas: fidelidade, multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
 
 Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 curtidas, 0 comentários. Melhores: reel Seu Antônio/pizzaria (131 alcance, 2 compart.) e reel Seu Zé/padaria (81). Posts estáticos ficaram em 19–58.
