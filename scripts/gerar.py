@@ -15,6 +15,7 @@ spec.json pode ser um objeto ou uma lista de objetos:
    "nome": "Seu Zé", "negocio": "padaria", "cidade": "São João del-Rei",
    "conta": 800, "camisa": "#e4572e"}
    -> também grava a capa em <arquivo>.jpg; tem narração (voz pt-BR offline)
+   Opcional: "genero": "f"/"m" (padrão: "f" se o nome começa com "Dona").
    Opcional: "audios": ["cena1.wav", ..., "cena5.wav"] usa a voz gravada do Moisés no lugar da voz sintética.
    Dependências: pip install --break-system-packages "sherpa-onnx<2" num2words  (ffmpeg e Pillow)
 
@@ -100,8 +101,8 @@ def arte(spec, W, H):
     return im
 
 # ---------------- personagem ----------------
-def boneco(d, cx, cy, s=1.0, humor="normal", camisa=(228, 87, 46), t=0.0):
-    """Personagem original em estilo flat. cx,cy = centro do tronco."""
+def boneco(d, cx, cy, s=1.0, humor="normal", camisa=(228, 87, 46), t=0.0, fem=False):
+    """Personagem original em estilo flat. cx,cy = centro do tronco. fem=True: cabelo comprido."""
     b = math.sin(t * 6) * 6 * s if humor == "feliz" else 0
     cy += b
     # pernas
@@ -123,6 +124,8 @@ def boneco(d, cx, cy, s=1.0, humor="normal", camisa=(228, 87, 46), t=0.0):
     d.rounded_rectangle((cx - 110 * s, cy - 100 * s, cx + 110 * s, cy + 170 * s), radius=60 * s, fill=camisa)
     # cabeça
     hy = cy - 200 * s
+    if fem:  # cabelo comprido atrás da cabeça
+        d.rounded_rectangle((cx - 122 * s, hy - 100 * s, cx + 122 * s, hy + 125 * s), radius=70 * s, fill=HAIR)
     d.rectangle((cx - 28 * s, hy + 70 * s, cx + 28 * s, cy - 90 * s), fill=SKIN)
     d.ellipse((cx - 105 * s, hy - 105 * s, cx + 105 * s, hy + 105 * s), fill=SKIN)
     d.chord((cx - 108 * s, hy - 112 * s, cx + 108 * s, hy + 40 * s), 180, 360, fill=HAIR)
@@ -212,10 +215,12 @@ def reel(spec):
     cid = spec.get("cidade", "São João del-Rei"); conta = int(spec.get("conta", 800))
     cam = hexrgb(spec.get("camisa", "#e4572e"))
     eco = round(conta * 0.33); nova = conta - eco; anual = eco * 12
+    fem = spec.get("genero", "f" if nome.lower().startswith("dona") else "m") == "f"
+    o_a, dono, ele = ("a", "dona", "ela") if fem else ("o", "dono", "ele")
     falas = {
-        "apresenta": f"Esse é o {nome}, dono de {neg} em {cid}.",
-        "conta": f"Todo mês, ele paga {extenso(conta)} reais na conta da Cemig.",
-        "perde": f"Mas ele não sabe do desconto, e perde {extenso(eco)} reais por mês. São {extenso(anual)} reais por ano!",
+        "apresenta": f"Ess{'a' if fem else 'e'} é {o_a} {nome}, {dono} de {neg} em {cid}.",
+        "conta": f"Todo mês, {ele} paga {extenso(conta)} reais na conta da Cemig.",
+        "perde": f"Mas {ele} não sabe do desconto, e perde {extenso(eco)} reais por mês. São {extenso(anual)} reais por ano!",
         "desconto": f"Com desconto a partir de trinta e três por cento, a conta cai pra {extenso(nova)} reais. Sem obra, sem instalação e sem fidelidade.",
         "cta": "Sua conta da Cemig passa de quatrocentos reais? Comenta conta, que eu faço sua simulação grátis. Fala com o Moisés!",
     }
@@ -253,18 +258,18 @@ def reel(spec):
         im, d = fundo(W, H)
         k = min(1, lt / 0.4)
         if nomec == "apresenta":
-            texto_centro(d, W, 230 + DY, f"Esse é o {nome}", font("Black", 96), YEL)
-            texto_centro(d, W, 360 + DY, f"dono de {neg} em {cid}", font("SemiBold", 60))
-            boneco(d, W / 2, 1180 + DY + (1 - k) * 300, 1.5, "normal", cam, lt)
+            texto_centro(d, W, 230 + DY, f"Ess{'a' if fem else 'e'} é {o_a} {nome}", font("Black", 96), YEL)
+            texto_centro(d, W, 360 + DY, f"{dono} de {neg} em {cid}", font("SemiBold", 60))
+            boneco(d, W / 2, 1180 + DY + (1 - k) * 300, 1.5, "normal", cam, lt, fem)
         elif nomec == "conta":
-            texto_centro(d, W, 200 + DY, "Todo mês ele paga", font("SemiBold", 66))
+            texto_centro(d, W, 200 + DY, f"Todo mês {ele} paga", font("SemiBold", 66))
             conta_card(d, W / 2 - 260, 330 + DY, int(conta * min(1, lt / 1.6)), NAVY)
-            boneco(d, W / 2, 1290 + DY, 1.3, "triste", cam, lt)
+            boneco(d, W / 2, 1290 + DY, 1.3, "triste", cam, lt, fem)
         elif nomec == "perde":
-            texto_centro(d, W, 190 + DY, "Mas ele não sabe do desconto...", font("ExtraBold", 64))
+            texto_centro(d, W, 190 + DY, f"Mas {ele} não sabe do desconto...", font("ExtraBold", 64))
             texto_centro(d, W, 330 + DY, f"e perde {brl(eco)} por mês", font("Black", 80), YEL)
             texto_centro(d, W, 440 + DY, f"({brl(anual)} por ano!)", font("SemiBold", 52))
-            boneco(d, W / 2, 1320 + DY, 1.3, "triste", cam, lt)
+            boneco(d, W / 2, 1320 + DY, 1.3, "triste", cam, lt, fem)
             for j in range(6):
                 fase = (lt * 0.9 + j / 6) % 1
                 nota(d, 160 + j * 140 + math.sin(lt * 3 + j) * 40, 1080 + DY - fase * 480, s=0.9)
@@ -275,13 +280,13 @@ def reel(spec):
             d.rounded_rectangle((W / 2 - 300, 630 + DY, W / 2 + 300, 780 + DY), radius=40, fill=YEL)
             d.text((W / 2 - d.textlength(txt, font=f) / 2, 652 + DY), txt, font=f, fill=NAVY)
             texto_centro(d, W, 810 + DY, "sem obra • sem instalação • sem fidelidade", font("SemiBold", 42), SOFT)
-            boneco(d, W / 2, 1370 + DY, 1.25, "feliz", cam, lt)
+            boneco(d, W / 2, 1370 + DY, 1.25, "feliz", cam, lt, fem)
         else:
             texto_centro(d, W, 230 + DY, "Sua conta da Cemig passa de R$ 400?", font("Black", 88), WHITE, lh=104)
             d.rounded_rectangle((90, 720 + DY, W - 90, 940 + DY), radius=50, fill=YEL)
             texto_centro(d, W, 760 + DY, "Comenta CONTA", font("Black", 100), NAVY)
             texto_centro(d, W, 1010 + DY, "que eu faço sua simulação grátis", font("SemiBold", 52))
-            boneco(d, W / 2, 1480 + DY, 0.95, "feliz", cam, lt)
+            boneco(d, W / 2, 1480 + DY, 0.95, "feliz", cam, lt, fem)
         topo(d, W)
         if nomec == "desconto" and capa is None and lt > 1.0:
             capa = im.copy()
