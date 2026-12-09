@@ -16,8 +16,12 @@
 | 2026-12-07 | Story | "Dá pra pagar menos na Cemig sem instalar nada? Dá sim! / Me chama no Direct" (stories/2026-12-07.jpg) | IG 18053555297819035 |
 | 2026-12-08 | Post (terça, dúvida) | "Precisa instalar placa?" — Não (posts/2026-12-03-placa.jpg) | IG 18136375045664826 · FB 1562888083566287_122103005307571331 |
 | 2026-12-08 | Story | "Desconto na Cemig sem mexer em nada: -33% / sem obra, sem investimento, sem fidelidade / Me chama no Direct" (stories/2026-12-08.jpg) | IG 18092930903274102 |
+| 2026-12-09 | Reel (quarta) | Dona Cida, salão, Santa Cruz de Minas, conta R$ 700 → R$ 231/mês, R$ 2.772/ano (camisa rosa #d6336c; 1ª personagem feminina) | IG 18032967827923822 · FB 1562888083566287_122103999999571331 |
+| 2026-12-09 | Story | "Casa ou empresa: Sua conta da Cemig passa de R$ 400? A partir de 33% de desconto / sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-09.jpg) | IG 18110136509526444 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12). Próximas: fidelidade, multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
 
 Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 curtidas, 0 comentários. Melhores: reel Seu Antônio/pizzaria (131 alcance, 2 compart.) e reel Seu Zé/padaria (81). Posts estáticos ficaram em 19–58.
+
+Obs.: desde 09/12 o gerador aceita personagem feminina ("Dona ..." → "Essa é a", "dona de", "ela", cabelo comprido; ou "genero": "f"/"m").
