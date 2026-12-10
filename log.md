@@ -18,6 +18,8 @@
 | 2026-12-08 | Story | "Desconto na Cemig sem mexer em nada: -33% / sem obra, sem investimento, sem fidelidade / Me chama no Direct" (stories/2026-12-08.jpg) | IG 18092930903274102 |
 | 2026-12-09 | Reel (quarta) | Dona Cida, salão, Santa Cruz de Minas, conta R$ 700 → R$ 231/mês, R$ 2.772/ano (camisa rosa #d6336c; 1ª personagem feminina) | IG 18032967827923822 · FB 1562888083566287_122103999999571331 |
 | 2026-12-09 | Story | "Casa ou empresa: Sua conta da Cemig passa de R$ 400? A partir de 33% de desconto / sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-09.jpg) | IG 18110136509526444 |
+| 2026-12-10 | Post (quinta, economia) | Conta R$ 2.000 → R$ 660/mês, R$ 7.920/ano (posts/2026-12-10-economia-2000.jpg) | IG 17912882838668129 · FB 1562888083566287_122104893879571331 |
+| 2026-12-10 | Story | "Simulação grátis: Manda a foto da sua última conta da Cemig / Eu faço a conta pra você / Me chama no Direct" (stories/2026-12-10.jpg) | IG 18120299171020596 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12). Próximas: fidelidade, multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
