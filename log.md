@@ -24,6 +24,8 @@
 | 2026-12-11 | Story | "Fim de ano chegando: Que tal começar 2027 pagando menos na Cemig? -33% / sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-11.jpg) | IG 18161694982519237 |
 | 2026-12-12 | Post (sábado, segmento/cidade) | Pousada em Tiradentes: "Sua conta da Cemig passa de R$ 400? -33%" (posts/2026-12-12-pousada-tiradentes.jpg) | IG 18101149751439045 · FB 1562888083566287_122106776043571331 |
 | 2026-12-12 | Story | "Fim de semana: Conta de R$ 1.500 na Cemig? R$ 495/mês (R$ 5.940/ano) / Me chama no Direct" (stories/2026-12-12.jpg) | IG 18118792873844814 |
+| 2026-12-14 | Reel (segunda) | Dona Rosa, sorveteria, Ritápolis, conta R$ 1.600 → R$ 528/mês, R$ 6.336/ano (camisa vermelha #e63946) | IG 18114893521909123 · FB 1562888083566287_122108455293571331 |
+| 2026-12-14 | Story | "Calor chegou, conta subiu? Ventilador e geladeira a mil na Cemig? -33% / Me chama no Direct" (stories/2026-12-14.jpg) | IG 18404849494167411 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12). Próximas: fidelidade, multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
@@ -31,3 +33,5 @@ Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas 
 Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 curtidas, 0 comentários. Melhores: reel Seu Antônio/pizzaria (131 alcance, 2 compart.) e reel Seu Zé/padaria (81). Posts estáticos ficaram em 19–58.
 
 Obs.: desde 09/12 o gerador aceita personagem feminina ("Dona ..." → "Essa é a", "dona de", "ela", cabelo comprido; ou "genero": "f"/"m").
+
+Semana 07/12–13/12 (IG): 76 seguidores (+23), alcance 63, 321 visualizações, 9 curtidas, 0 comentários. Melhores: reel Seu Geraldo/restaurante/Prados (17 alcance, 3 curtidas) e reel Dona Maria/mercadinho/Lavras (14, 2). Posts estáticos 9–11.
