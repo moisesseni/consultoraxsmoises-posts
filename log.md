@@ -26,8 +26,10 @@
 | 2026-12-12 | Story | "Fim de semana: Conta de R$ 1.500 na Cemig? R$ 495/mês (R$ 5.940/ano) / Me chama no Direct" (stories/2026-12-12.jpg) | IG 18118792873844814 |
 | 2026-12-14 | Reel (segunda) | Dona Rosa, sorveteria, Ritápolis, conta R$ 1.600 → R$ 528/mês, R$ 6.336/ano (camisa vermelha #e63946) | IG 18114893521909123 · FB 1562888083566287_122108455293571331 |
 | 2026-12-14 | Story | "Calor chegou, conta subiu? Ventilador e geladeira a mil na Cemig? -33% / Me chama no Direct" (stories/2026-12-14.jpg) | IG 18404849494167411 |
+| 2026-12-15 | Post (terça, dúvida) | "Tem fidelidade?" — Não, sem multa pra sair (posts/2026-12-15-fidelidade.jpg) | IG 18185672515429828 · FB 1562888083566287_122108913867571331 |
+| 2026-12-15 | Story | "Pergunta rápida: Tem medo de ficar preso num contrato? Sem fidelidade. / Sai quando quiser, sem multa / Me chama no Direct" (stories/2026-12-15.jpg) | IG 18137964700600148 |
 
-Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12). Próximas: fidelidade, multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
+Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
 
 Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 curtidas, 0 comentários. Melhores: reel Seu Antônio/pizzaria (131 alcance, 2 compart.) e reel Seu Zé/padaria (81). Posts estáticos ficaram em 19–58.
