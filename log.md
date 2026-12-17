@@ -30,6 +30,8 @@
 | 2026-12-15 | Story | "Pergunta rápida: Tem medo de ficar preso num contrato? Sem fidelidade. / Sai quando quiser, sem multa / Me chama no Direct" (stories/2026-12-15.jpg) | IG 18137964700600148 |
 | 2026-12-16 | Reel (quarta) | Seu Joaquim, açougue, Coronel Xavier Chaves, conta R$ 950 → R$ 314/mês, R$ 3.768/ano (camisa azul #1d6fb8) | IG 18113953202300342 · FB 1562888083566287_122109339315571331 |
 | 2026-12-16 | Story | "Comércio da região: Freezer e balcão ligados o dia todo? -33% / sem obra, sem investimento, sem multa / Me chama no Direct" (stories/2026-12-16.jpg) | IG 17998474710065255 |
+| 2026-12-17 | Post (quinta, economia) | Conta R$ 600 → R$ 198/mês, R$ 2.376/ano (posts/2026-12-17-economia-600.jpg) | IG 17920613499557634 · FB 1562888083566287_122109770649571331 |
+| 2026-12-17 | Story | "Faz a conta comigo: Quanto você paga na Cemig? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-17.jpg) | IG 18480548434138965 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
