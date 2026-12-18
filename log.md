@@ -32,6 +32,8 @@
 | 2026-12-16 | Story | "Comércio da região: Freezer e balcão ligados o dia todo? -33% / sem obra, sem investimento, sem multa / Me chama no Direct" (stories/2026-12-16.jpg) | IG 17998474710065255 |
 | 2026-12-17 | Post (quinta, economia) | Conta R$ 600 → R$ 198/mês, R$ 2.376/ano (posts/2026-12-17-economia-600.jpg) | IG 17920613499557634 · FB 1562888083566287_122109770649571331 |
 | 2026-12-17 | Story | "Faz a conta comigo: Quanto você paga na Cemig? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-17.jpg) | IG 18480548434138965 |
+| 2026-12-18 | Reel (sexta) | Seu Tião, academia, Barbacena, conta R$ 2.200 → R$ 726/mês, R$ 8.712/ano (camisa verde #2e7d32) | IG 18175979056467622 · FB 1562888083566287_122110113843571331 |
+| 2026-12-18 | Story | "Sexta-feira: Sua empresa gasta mais de R$ 2 mil na Cemig? -33% / mais de R$ 8 mil por ano, sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-18.jpg) | IG 17924752437524955 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
@@ -41,3 +43,5 @@ Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 c
 Obs.: desde 09/12 o gerador aceita personagem feminina ("Dona ..." → "Essa é a", "dona de", "ela", cabelo comprido; ou "genero": "f"/"m").
 
 Semana 07/12–13/12 (IG): 76 seguidores (+23), alcance 63, 321 visualizações, 9 curtidas, 0 comentários. Melhores: reel Seu Geraldo/restaurante/Prados (17 alcance, 3 curtidas) e reel Dona Maria/mercadinho/Lavras (14, 2). Posts estáticos 9–11.
+
+Obs.: nomes longos ("Seu Sebastião") quebram linha e sobrepõem o subtítulo no reel — usar nomes curtos.
