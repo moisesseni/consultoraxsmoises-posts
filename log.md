@@ -34,6 +34,8 @@
 | 2026-12-17 | Story | "Faz a conta comigo: Quanto você paga na Cemig? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-17.jpg) | IG 18480548434138965 |
 | 2026-12-18 | Reel (sexta) | Seu Tião, academia, Barbacena, conta R$ 2.200 → R$ 726/mês, R$ 8.712/ano (camisa verde #2e7d32) | IG 18175979056467622 · FB 1562888083566287_122110113843571331 |
 | 2026-12-18 | Story | "Sexta-feira: Sua empresa gasta mais de R$ 2 mil na Cemig? -33% / mais de R$ 8 mil por ano, sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-18.jpg) | IG 17924752437524955 |
+| 2026-12-19 | Post (sábado, segmento/cidade) | Oficina em São João del-Rei: "Compressor ligado o dia todo? -33%" (posts/2026-12-19-oficina-sjdr.jpg) | IG 18108403667355441 · FB 1562888083566287_122110521849571331 |
+| 2026-12-19 | Story | "Sábado: Sua conta de luz veio salgada esse mês? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-19.jpg) | IG 18136133110827083 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
