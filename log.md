@@ -36,6 +36,8 @@
 | 2026-12-18 | Story | "Sexta-feira: Sua empresa gasta mais de R$ 2 mil na Cemig? -33% / mais de R$ 8 mil por ano, sem obra, sem fidelidade, sem multa / Me chama no Direct" (stories/2026-12-18.jpg) | IG 17924752437524955 |
 | 2026-12-19 | Post (sábado, segmento/cidade) | Oficina em São João del-Rei: "Compressor ligado o dia todo? -33%" (posts/2026-12-19-oficina-sjdr.jpg) | IG 18108403667355441 · FB 1562888083566287_122110521849571331 |
 | 2026-12-19 | Story | "Sábado: Sua conta de luz veio salgada esse mês? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-19.jpg) | IG 18136133110827083 |
+| 2026-12-21 | Reel (segunda) | Dona Lena, clínica, São João del-Rei, conta R$ 1.400 → R$ 462/mês, R$ 5.544/ano (camisa marrom #6d4c41) | IG 18341163880263278 · FB 1562888083566287_122111243313571331 |
+| 2026-12-21 | Story | "Semana de Natal: Presente bom é conta de luz mais barata -33% / sem obra e sem fidelidade, manda a foto da última conta / Me chama no Direct" (stories/2026-12-21.jpg) | IG 18145969681626971 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
@@ -47,3 +49,5 @@ Obs.: desde 09/12 o gerador aceita personagem feminina ("Dona ..." → "Essa é 
 Semana 07/12–13/12 (IG): 76 seguidores (+23), alcance 63, 321 visualizações, 9 curtidas, 0 comentários. Melhores: reel Seu Geraldo/restaurante/Prados (17 alcance, 3 curtidas) e reel Dona Maria/mercadinho/Lavras (14, 2). Posts estáticos 9–11.
 
 Obs.: nomes longos ("Seu Sebastião") quebram linha e sobrepõem o subtítulo no reel — usar nomes curtos.
+
+Semana 14/12–20/12 (IG): 82 seguidores (+6), alcance 57, 357 visualizações, 19 curtidas, 0 comentários. Melhores: reel Seu Joaquim/açougue/CXC (17 alcance, 20 views) e post "Tem fidelidade?" (15 alcance, 29 views). Todos os posts ficaram entre 12 e 17 de alcance.
