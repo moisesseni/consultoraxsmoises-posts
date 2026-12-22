@@ -38,8 +38,10 @@
 | 2026-12-19 | Story | "Sábado: Sua conta de luz veio salgada esse mês? -33% / manda a foto da última conta, simulação grátis / Me chama no Direct" (stories/2026-12-19.jpg) | IG 18136133110827083 |
 | 2026-12-21 | Reel (segunda) | Dona Lena, clínica, São João del-Rei, conta R$ 1.400 → R$ 462/mês, R$ 5.544/ano (camisa marrom #6d4c41) | IG 18341163880263278 · FB 1562888083566287_122111243313571331 |
 | 2026-12-21 | Story | "Semana de Natal: Presente bom é conta de luz mais barata -33% / sem obra e sem fidelidade, manda a foto da última conta / Me chama no Direct" (stories/2026-12-21.jpg) | IG 18145969681626971 |
+| 2026-12-22 | Post (terça, dúvida) | "Muda alguma coisa na minha energia?" — Não, mesma rede da Cemig (posts/2026-12-22-energia.jpg) | IG 18139977814779610 · FB 1562888083566287_122111543793571331 |
+| 2026-12-22 | Story | "Pergunta que todo mundo faz: A luz muda alguma coisa? Nada. / mesma rede da Cemig, desconto a partir de 33%, sem obra e sem fidelidade / Me chama no Direct" (stories/2026-12-22.jpg) | IG 18133940150477246 |
 
-Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12). Próximas: multa, muda a energia?, quanto tempo, vale pra casa?, quem pode participar.
+Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12, já falou de multa), "Muda alguma coisa na minha energia?" (22/12). Próximas: vale pra casa?, quem pode participar?, quanto tempo leva?, multa (por último, pois já saiu junto com fidelidade).
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
 
 Semana 30/11–06/12 (IG): 53 seguidores, alcance 201, 470 visualizações, 26 curtidas, 0 comentários. Melhores: reel Seu Antônio/pizzaria (131 alcance, 2 compart.) e reel Seu Zé/padaria (81). Posts estáticos ficaram em 19–58.
