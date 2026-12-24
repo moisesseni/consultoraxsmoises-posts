@@ -42,6 +42,8 @@
 | 2026-12-22 | Story | "Pergunta que todo mundo faz: A luz muda alguma coisa? Nada. / mesma rede da Cemig, desconto a partir de 33%, sem obra e sem fidelidade / Me chama no Direct" (stories/2026-12-22.jpg) | IG 18133940150477246 |
 | 2026-12-23 | Reel (quarta) | Seu Beto, pousada, Tiradentes, conta R$ 1.900 → R$ 627/mês, R$ 7.524/ano (camisa cinza #78909c) | IG 18145742104612891 · FB 1562888083566287_122111893035571331 |
 | 2026-12-23 | Story | "Fim de ano: Casa cheia, conta de luz alta? R$ 627/mês / numa conta de R$ 1.900, sem obra e sem fidelidade / Me chama no Direct" (stories/2026-12-23.jpg) | IG 18257608717311111 |
+| 2026-12-24 | Post (quinta, economia) | Conta R$ 1.000 → R$ 330/mês, R$ 3.960/ano + Feliz Natal na legenda (posts/2026-12-24-economia-1000.jpg) | IG 17880298035638187 · FB 1562888083566287_122112246957571331 |
+| 2026-12-24 | Story | "Feliz Natal!: Em 2027, que tal pagar menos na Cemig? -33% / sem obra e sem fidelidade, manda a foto da última conta / Me chama no Direct" (stories/2026-12-24.jpg) | IG 18040114286913566 |
 
 Dúvidas de terça já usadas: "Precisa instalar placa?" (08/12), "Tem fidelidade?" (15/12, já falou de multa), "Muda alguma coisa na minha energia?" (22/12). Próximas: vale pra casa?, quem pode participar?, quanto tempo leva?, multa (por último, pois já saiu junto com fidelidade).
 Obs.: a legenda do IG de 03/12 saiu com 5 emojis (✅ conta como emoji) — nas próximas, usar "-" nas listas.
