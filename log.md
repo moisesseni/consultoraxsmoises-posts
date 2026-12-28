@@ -61,3 +61,7 @@ Semana 14/12–20/12 (IG): 82 seguidores (+6), alcance 57, 357 visualizações, 
 | 2026-12-25 | Story | "Feliz Natal!: Oficina com conta de R$ 1.200? R$ 396/mês / de economia, desconto a partir de 33%, sem obra e sem fidelidade / Me chama no Direct" (stories/2026-12-25.jpg) | IG 18110964293199095 |
 | 2026-12-26 | Post (sábado, segmento/cidade) | Padaria em Prados: "Forno e vitrine ligados o dia todo? -33%" (posts/2026-12-26-padaria-prados.jpg) | IG 18043074398854843 · FB 1562888083566287_122112928839571331 |
 | 2026-12-26 | Story | "Sábado: Conta de R$ 800 na Cemig? R$ 264/mês / R$ 3.168 por ano, manda a foto da última conta / Me chama no Direct" (stories/2026-12-26.jpg) | IG 18117468845274234 |
+| 2026-12-28 | Reel (segunda) | Dona Nena, pizzaria, Lavras, conta R$ 1.500 → R$ 495/mês, R$ 5.940/ano (camisa roxa #6a1b9a) | IG 18123965258102234 · FB 1562888083566287_122113711557571331 |
+| 2026-12-28 | Story | "Ano novo: 2027 com a conta de luz mais leve? -33% / sem obra, sem fidelidade e sem multa, manda a foto da última conta / Me chama no Direct" (stories/2026-12-28.jpg) | IG 18136652185935898 |
+
+Semana 21/12–27/12 (IG): 88 seguidores (+6), 343 visualizações, 1 curtida, 0 comentários (alcance diário 9–32). Melhores: post economia R$ 1.000 (17 alcance, 33 views) e post "Muda alguma coisa na minha energia?" (14, 30). Reels ficaram em 13–14 de alcance, 20 views.
