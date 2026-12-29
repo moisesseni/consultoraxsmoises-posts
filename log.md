@@ -65,3 +65,7 @@ Semana 14/12–20/12 (IG): 82 seguidores (+6), alcance 57, 357 visualizações, 
 | 2026-12-28 | Story | "Ano novo: 2027 com a conta de luz mais leve? -33% / sem obra, sem fidelidade e sem multa, manda a foto da última conta / Me chama no Direct" (stories/2026-12-28.jpg) | IG 18136652185935898 |
 
 Semana 21/12–27/12 (IG): 88 seguidores (+6), 343 visualizações, 1 curtida, 0 comentários (alcance diário 9–32). Melhores: post economia R$ 1.000 (17 alcance, 33 views) e post "Muda alguma coisa na minha energia?" (14, 30). Reels ficaram em 13–14 de alcance, 20 views.
+| 2026-12-29 | Post (terça, dúvida) | "Vale pra casa também?" — Vale sim, casa com conta acima de R$ 400 (posts/2026-12-29-casa.jpg) | IG 18053512070821923 · FB 1562888083566287_122114073243571331 |
+| 2026-12-29 | Story | "Casa de família: Ar, chuveiro e geladeira pesando na conta? -33% / pra casa com conta acima de R$ 400, sem obra e sem fidelidade / Me chama no Direct" (stories/2026-12-29.jpg) | IG 18149398018718011 |
+
+Dúvidas de terça usadas até agora: placa (08/12), fidelidade (15/12), energia (22/12), casa (29/12). Próximas: quem pode participar?, quanto tempo leva?, multa.
