@@ -71,3 +71,5 @@ Semana 21/12–27/12 (IG): 88 seguidores (+6), 343 visualizações, 1 curtida, 0
 Dúvidas de terça usadas até agora: placa (08/12), fidelidade (15/12), energia (22/12), casa (29/12). Próximas: quem pode participar?, quanto tempo leva?, multa.
 | 2026-12-30 | Reel (quarta) | Seu Antônio, restaurante, Ritápolis, conta R$ 900 → R$ 297/mês, R$ 3.564/ano (camisa verde-petróleo #00897b) | IG 18161871784522705 · FB 1562888083566287_122114405757571331 |
 | 2026-12-30 | Story | "Véspera de Ano Novo: Conta de R$ 900 na Cemig? R$ 297/mês / R$ 3.564 por ano, sem obra, sem fidelidade e sem multa / Me chama no Direct" (stories/2026-12-30.jpg) | IG 17985001694915591 |
+| 2026-12-31 | Post (quinta, economia) | Conta R$ 2.500 → R$ 825/mês, R$ 9.900/ano + Feliz Ano Novo na legenda (posts/2026-12-31-economia-2500.jpg) | IG 18032952371927093 · FB 1562888083566287_122114712639571331 |
+| 2026-12-31 | Story | "Último dia de 2026: Já fez sua simulação? É grátis. / manda a foto da última conta da Cemig, desconto a partir de 33%, sem obra / Me chama no Direct" (stories/2026-12-31.jpg) | IG 18353395477287594 |
